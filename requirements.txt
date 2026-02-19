@@ -1,0 +1,10 @@
+
+opencv-python
+mediapipe
+numpy
+pyautogui
+onnxruntime
+pandas
+scikit-learn
+joblib
+skl2onnx
